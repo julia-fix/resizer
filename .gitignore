@@ -1,0 +1,9 @@
+node_modules/
+npm-debug.log*
+.DS_Store
+
+# Keep folders, ignore generated/input contents
+done/*
+todo/*
+!done/.gitkeep
+!todo/.gitkeep

@@ -1,0 +1,16 @@
+{
+  "name": "resizer",
+  "version": "1.0.0",
+  "description": "Resize, crop, and optimize WebP images in-place",
+  "main": "src/process.js",
+  "scripts": {
+    "process": "node src/process.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}
